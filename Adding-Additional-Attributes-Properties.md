@@ -1,0 +1,5 @@
+## Adding an attribute property
+To add a column to the Excel Template, simply add a Property to the AttributeMetadataRow class with the Column Attribute. Columns are displayed within the template in the same order as the properties in this class. To use this property within an attribute, add a property with a matching name to the Attribute class. The value will be mapped automatically.
+
+## Adding an attribute type
+To add an attribute type, create a class implementing the IAttribute interface. Most attribute types can extend the AttributeMetadataBase class, which simplifies creating any type that extends the AttributeMetadata class. When this class is extended, all attributes will be mapped automatically from the AttributeMetadataRow class. See "Adding an attribute property" above for details.
